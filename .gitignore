@@ -1,0 +1,4 @@
+# Excluir carpetas de Visual Studio y compilación
+.vs/
+bin/
+obj/
